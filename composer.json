@@ -1,5 +1,6 @@
 {
     "name": "ceping/core-algorithms",
+    "version": "1.0.0",
     "description": "术数共用算法包：农历换算、干支、二十四节气、五行生克与八字排盘",
     "type": "library",
     "license": "proprietary",
